@@ -1,0 +1,19 @@
+# Main Features
+
+These features come with the base install of the framework, there is no extra work needed to have these features functioning.
+
+* User Register/Login/Logout
+* User Management
+    + Add/Delete Users
+    + Change User Ranks
+* Teams
+    + Create Teams
+    + Parent/Child Teams
+    + Team User Ranks
+
+# Package Options
+
+These features are available through package install only.  You must download and install the package into your framework to use these.
+
+* User Messaging
+* Webstore Functionality
