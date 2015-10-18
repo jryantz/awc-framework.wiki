@@ -1,5 +1,7 @@
 [**Home**](/jryantz/awc-framework/wiki/Home)
 
+[**About**](/jryantz/awc-framework/wiki/About)
+
 #### Developers
 [**Interface**](/jryantz/awc-framework/wiki/Interface)
 
