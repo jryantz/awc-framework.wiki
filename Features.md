@@ -13,7 +13,6 @@ These features come with the base install of the framework, there is no extra wo
 
 These features are available through package install only.  You must download and install the package into your framework to use these.
 
-* User Messaging
 * Teams
     + Create Teams
     + Parent/Child Teams
