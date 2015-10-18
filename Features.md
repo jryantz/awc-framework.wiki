@@ -17,3 +17,5 @@ These features are available through package install only.  You must download an
 
 * User Messaging
 * Webstore Functionality
+    + Multi-wishlist
+    + Cart
