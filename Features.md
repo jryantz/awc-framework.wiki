@@ -2,6 +2,7 @@
 
 These features come with the base install of the framework, there is no extra work needed to have these features functioning.
 
+* Dynamic Front-End Website Creation
 * User Register/Login/Logout
 * User Management
     + Add/Delete Users
