@@ -7,6 +7,7 @@ These features come with the base install of the framework, there is no extra wo
 * User Management
     + Add/Delete Users
     + Change User Ranks
+* Site-wide Mailing/Newsletters
 
 # Package Options
 
