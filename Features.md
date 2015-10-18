@@ -19,3 +19,7 @@ These features are available through package install only.  You must download an
 * Webstore Functionality
     + Multi-wishlist
     + Cart
+* Invoice Creation and Management
+    + Generate Invoices
+    + Auto-mail Invoices
+    + Manage Current and Previous Invoices
