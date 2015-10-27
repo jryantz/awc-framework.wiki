@@ -5,7 +5,7 @@ These features come with the base install of the framework, there is no extra wo
 * Dynamic Front-End Website Creation
 * User Register/Login/Logout
     + Registering requires verification to pass on all fields.
-        - `Username` and `Password` must be a pre-approved length.
+        - `Username` must be a pre-approved length.
         - `Password` must be entered twice, and match.
         - `Email` must be a valid email - `name@website.ext`.
         - `Email` must be below a certain size - on each sides of the '@' - to fit in the database.
