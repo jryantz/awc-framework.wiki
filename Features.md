@@ -12,6 +12,7 @@ These features come with the base install of the framework, there is no extra wo
 * User Management
     + Add/Delete Users
         - When creating users, a random password can be generated.
+        - The password is 12 characters long - consists of lower and upper case letters, and numbers.
     + Change User Ranks
 * Site-wide Mailing/Newsletters
 
