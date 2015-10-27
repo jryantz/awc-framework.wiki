@@ -6,6 +6,7 @@ These features come with the base install of the framework, there is no extra wo
 * User Register/Login/Logout
 * User Management
     + Add/Delete Users
+        - When creating users, a random password can be generated.
     + Change User Ranks
 * Site-wide Mailing/Newsletters
 
