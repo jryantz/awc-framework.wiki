@@ -4,6 +4,8 @@ These features come with the base install of the framework, there is no extra wo
 
 * Dynamic Front-End Website Creation
 * User Register/Login/Logout
+    + Registering requires verification to pass on all fields.
+        - `Username` and `Password` must be a pre-approved length.
 * User Management
     + Add/Delete Users
         - When creating users, a random password can be generated.
