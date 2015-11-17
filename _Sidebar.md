@@ -5,6 +5,8 @@
 [**About**](/jryantz/awc-framework/wiki/About)
 
 #### Developers
+[**Packages**](/jryantz/awc-framework/wiki/Packages)
+
 [**Interface**](/jryantz/awc-framework/wiki/Interface)
 
 [**Classes**](/jryantz/awc-framework/wiki/Classes)
