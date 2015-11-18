@@ -4,14 +4,18 @@ Every package must include a `package.json` file.
 
 ## `package.json` Format
 
-{  
-"name":"",  
-"version":"",  
-"menu":{  
-},  
-"host-link":"",  
-"update-link":""  
-}  
+The package file should contain an assortment of items.
+
+* Name
+* Version
+* Menu
+    + Top
+    + Main
+    + Tools
+    + Options
+    + Site
+* Host Link
+* Update Link
 
 # Updates
 
