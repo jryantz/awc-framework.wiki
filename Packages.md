@@ -6,16 +6,26 @@ Every package must include a `package.json` file.
 
 The package file should contain an assortment of items.
 
-* Name
-* Version
-* Menu
-    + Top
-    + Main
-    + Tools
-    + Options
-    + Site
-* Host Link
-* Update Link
+* Name `name`
+    - _Description:_ 
+* Version `version`
+    - _Description:_ 
+* Menu `menu`
+    - _Description:_ 
+    + Top `top`
+        - _Description:_ 
+    + Main `main`
+        - _Description:_ 
+    + Tools `tools`
+        - _Description:_ 
+    + Options `options`
+        - _Description:_ 
+    + Site `site`
+        - _Description:_ 
+* Host Link `host-link`
+    - _Description:_ 
+* Update Link `update-link`
+    - _Description:_ 
 
 # Updates
 
