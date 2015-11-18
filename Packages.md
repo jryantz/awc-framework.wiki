@@ -9,7 +9,7 @@ The package file should contain an assortment of items.
 * Name `name`
     + _Description:_ This is the name of the website, the name entered here is the name that is shown throughout the website.
 * Version `version`
-    + _Description:_ The version is important for being able to have the auto-updater work.  For this to work properly is to follow [Semantic Versioning 2.0.0](http://semver.org/).  
+    + _Description:_ The version is necessary to have the auto-updater work.  For this to work properly, follow [Semantic Versioning 2.0.0](http://semver.org/).
 * Menu `menu`
     + _Description:_ 
     + Top `top`
