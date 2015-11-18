@@ -7,11 +7,11 @@ Every package must include a `package.json` file.
 The package file should contain an assortment of items.
 
 * Name `name`
-    - _Description:_ 
+    + _Description:_ This is the name of the website, the name entered here is the name that is shown throughout the website.
 * Version `version`
-    - _Description:_ 
+    + _Description:_ The version is important for being able to have the auto-updater work.  For this to work properly is to follow [Semantic Versioning 2.0.0](http://semver.org/).  
 * Menu `menu`
-    - _Description:_ 
+    + _Description:_ 
     + Top `top`
         - _Description:_ 
     + Main `main`
@@ -23,9 +23,9 @@ The package file should contain an assortment of items.
     + Site `site`
         - _Description:_ 
 * Host Link `host-link`
-    - _Description:_ 
+    + _Description:_ 
 * Update Link `update-link`
-    - _Description:_ 
+    + _Description:_ 
 
 # Updates
 
