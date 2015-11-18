@@ -5,13 +5,12 @@ Every package must include a `package.json` file.
 ## `package.json` Format
 
 {  
-    "name":"",  
-    "version":"",  
-    "menu":{  
-  
-    },  
-    "host-link":"",  
-    "update-link":""  
+"name":"",  
+"version":"",  
+"menu":{  
+},  
+"host-link":"",  
+"update-link":""  
 }  
 
 # Updates
