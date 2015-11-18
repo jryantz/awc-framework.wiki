@@ -2,6 +2,10 @@
 
 Every package must include a `package.json` file.
 
+## `package.json` Format
+
+
+
 # Updates
 
 Having an update function requires a specific naming practice.
